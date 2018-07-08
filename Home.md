@@ -16,16 +16,16 @@ Recycle Blue uses AI tagging services to classify user Images and then assigns p
 Users can peruse a market place to see what reusable items are being offered up by other users. They can view what items are being offered near them by viewing the map or they can see a list of all the items on offer by going to the ads page. The aim of the market place is to encourage the reuse of otherwise non-recyclable items as well as to help businesses that recycle heavy duty items like refrigerators find those particular items.
 
 ### The User Dashboard
-![PLUS ICON](https://i.imgur.com/PchhMZU.jpg)
-
-### Data Visualizations
-![Data Viz](https://i.imgur.com/kDxRPbu.jpg)
+![PLUS ICON](https://i.imgur.com/7u4Tve5.jpg)
+![Data Viz](https://i.imgur.com/kIf2uni.jpg)
 
 ### The Marketplace
 
 ![Marketplace Map-View](https://i.imgur.com/LLsf16l.jpg)
 
-_Marketplace Map View_
+
+### Cross Compatibility
+![cross compatible](https://i.imgur.com/LRcxpIp.jpg)
 
 
 ### Link To Expo
